@@ -2,9 +2,9 @@
 
 **International Derivatives Expertise and Systems**
 
-IDEAS is a firm specializing in finanical markets, OTC derivatives, quantitative risk
-management, and regulatory capital analysis. Founded in 2013, we conduct 
-quantitative research, test and execute trading strategies, and
+IDEAS specializes in global financial markets, OTC derivatives, quantitative risk
+management, and bank regulatory capital. Founded in 2013, we conduct 
+quantitative research, develop and execute trading strategies, and
 provide advisory services to financial institutions across
 US, Canadian, UK, and EU jurisdictions.
 
