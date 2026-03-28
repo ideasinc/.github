@@ -5,7 +5,7 @@
 IDEAS specializes in global financial markets, OTC derivatives, quantitative risk
 management, and bank regulatory capital. Founded in 2013, we conduct 
 quantitative research, develop and execute trading strategies, and
-provide advisory services to financial institutions across
+provide consulting advisory services to financial institutions across
 US, Canadian, UK, and EU jurisdictions.
 
 **Core practice areas:**
